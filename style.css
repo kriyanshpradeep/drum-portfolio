@@ -2,40 +2,147 @@
 
 
 body {
-    font-family: "Poppins", "Century Gothic", Arial, sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: 18px;
     line-height: 1.6;
-    background-color: #090d16;
-    background-image: linear-gradient(rgba(0, 180, 216, 0.07) 1px, transparent 1px),
-                      linear-gradient(90deg, rgba(0, 180, 216, 0.07) 1px, transparent 1px);
-    background-size: 30px 30px;
+    background-color: #050811;
+    background-image: 
+        radial-gradient(circle at top center, rgba(0, 180, 216, 0.18) 0%, transparent 60%),
+        linear-gradient(rgba(0, 180, 216, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 180, 216, 0.08) 1px, transparent 1px);
+    background-size: 100% 100%, 30px 30px, 30px 30px;
     color: #e2e8f0;
     max-width: 800px;
-    margin: 0 auto;
-    padding: 20px;
+    margin: 20px auto;
+    padding: 30px;
+    border: 1px solid rgba(0, 180, 216, 0.35);
+    border-radius: 16px;
+    box-shadow: 0 0 40px rgba(0, 180, 216, 0.15), inset 0 0 25px rgba(0, 180, 216, 0.08);
 }
 
 h1 {
-    font-size: 46px;
+    font-size: clamp(28px, 6vw, 48px);
+    text-align: center;
+    text-shadow: 0 0 18px rgba(0, 180, 216, 0.75);
+    margin-bottom: 5px;
 }
 
 h2 {
     font-size: 32px;
     border-left: 4px solid #00b4d8;
-    padding-left: 10px;
+    padding-left: 12px;
+    text-shadow: 0 0 12px rgba(0, 180, 216, 0.5);
+    margin-top: 35px;
 }
 
 h1, h2 {
-    font-family: "Oswald", "Agency FB", Arial, sans-serif;
-    color: #00b4d8;
-    letter-spacing: 1.5px;
+    font-family: "Oswald", sans-serif;
+    color: #00d4ff;
+    letter-spacing: 2px;
     text-transform: uppercase;
 }
 
 video {
     max-width: 100%;
     height: auto;
-    border-radius: 8px;
-    border: 2px solid #00b4d8;
-    box-shadow: 0 0 15px rgba(0, 180, 216, 0.3);
+    border-radius: 12px;
+    border: 2px solid #00d4ff;
+    box-shadow: 0 0 25px rgba(0, 212, 255, 0.45);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    margin-top: 15px;
+}
+
+.skill-card {
+    background: rgba(10, 18, 36, 0.75);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(0, 212, 255, 0.45);
+    border-radius: 10px;
+    padding: 16px 18px;
+    box-shadow: 0 0 12px rgba(0, 180, 216, 0.15);
+    transition: all 0.25s ease;
+}
+
+.skill-card:hover {
+    border-color: #00d4ff;
+    box-shadow: 0 0 22px rgba(0, 212, 255, 0.4);
+}
+
+.skill-card h3 {
+    font-family: "Oswald", sans-serif;
+    color: #00d4ff;
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-align: left;
+    margin-top: 0;
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgba(0, 212, 255, 0.3);
+    padding-bottom: 6px;
+}
+
+.skill-card ul {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 16px;
+    color: #cbd5e1;
+}
+
+.setlist-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 15px;
+}
+
+.band-dropdown {
+    background: rgba(10, 18, 36, 0.75);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(0, 212, 255, 0.45);
+    border-radius: 10px;
+    padding: 14px 18px;
+    box-shadow: 0 0 12px rgba(0, 180, 216, 0.15);
+    transition: all 0.25s ease;
+}
+
+.band-dropdown:hover,
+.band-dropdown[open] {
+    border-color: #00d4ff;
+    background: rgba(13, 25, 48, 0.9);
+    box-shadow: 0 0 22px rgba(0, 212, 255, 0.45), inset 0 0 10px rgba(0, 212, 255, 0.15);
+}
+
+.band-dropdown summary {
+    font-family: "Oswald", sans-serif;
+    color: #00d4ff;
+    font-size: 22px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    user-select: none;
+    text-shadow: 0 0 8px rgba(0, 212, 255, 0.4);
+}
+
+.band-dropdown ul {
+    margin-top: 12px;
+    margin-bottom: 5px;
+    padding-left: 22px;
+    font-size: 16px;
+    border-top: 1px solid rgba(0, 212, 255, 0.3);
+    padding-top: 12px;
+    color: #cbd5e1;
+}
+h3 {
+    font-size: 16px;
+    text-shadow: 0 0 18px rgba(0, 180, 216, 0.75);
+    margin-bottom: 5px;
+}
+h4 {
+    font-size: 16px;
+    text-shadow: 0 0 18px rgba(41, 175, 201, 0.75);
+    margin-bottom: 5px;
 }
